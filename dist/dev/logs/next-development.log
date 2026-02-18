@@ -1,0 +1,119 @@
+[00:00:00.652] Server  LOG     ✓ Ready in 470ms
+[00:42:19.778] Server  ERROR   ⨯ Error: ENOENT: no such file or directory, open '/Users/ai-computer/Nutstore Files/.symlinks/坚果云/2026/zhida-ai/dist/dev/server/app/page/build-manifest.json'
+[00:42:19.781] Server  ERROR   ⨯ TurbopackInternalError: Failed to write page endpoint /_app
+
+Caused by:
+- content is not available as task execution failed
+- content is not available as task execution failed
+- Failed to restore task data (corrupted database or bug): Meta for ImportMap::extend (TaskId 132996))
+
+Debug info:
+- Execution of get_written_endpoint_with_issues_operation failed
+- Execution of endpoint_write_to_disk failed
+- Execution of <PageEndpoint as Endpoint>::output failed
+- Failed to write page endpoint /_app
+- Execution of PageEndpoint::output failed
+- Execution of *ChunkGroupResult::all_assets failed
+- Execution of PageEndpoint::client_chunk_group failed
+- Execution of PageEndpoint::client_evaluatable_assets failed
+- content is not available as task execution failed
+- Execution of PageEndpoint::client_module failed
+- content is not available as task execution failed
+- Execution of *create_page_loader_entry_module failed
+- Execution of PagesProject::client_module_context failed
+- Execution of *ModuleAssetContext::new failed
+- Execution of get_client_module_options_context failed
+- Execution of get_jsx_transform_options failed
+- Execution of assert_can_resolve_react_refresh failed
+- Execution of *ResolveResult::first_source failed
+- Execution of *resolve failed
+- Execution of *apply_cjs_specific_options failed
+- Execution of resolve_options failed
+- Execution of *ResolveOptions::with_extended_fallback_import_map failed
+- Execution of ResolveOptions::with_extended_import_map failed
+- Failed to restore task data (corrupted database or bug): Meta for ImportMap::extend (TaskId 132996))
+  
+  Caused by:
+      0: Looking up data for TaskId 132996 from database failed
+      1: Unable to open static sorted file referenced from 00000072.meta
+      2: Unable to open static sorted file 00000068.sst
+      3: No such file or directory (os error 2)
+[00:42:19.801] Server  ERROR   Error: ENOENT: no such file or directory, open '/Users/ai-computer/Nutstore Files/.symlinks/坚果云/2026/zhida-ai/dist/dev/server/app/page/build-manifest.json'
+[00:42:19.804] Server  ERROR   ⨯ TurbopackInternalError: Failed to write page endpoint /_app
+
+Caused by:
+- content is not available as task execution failed
+- content is not available as task execution failed
+- Failed to restore task data (corrupted database or bug): Meta for ImportMap::extend (TaskId 132996))
+
+Debug info:
+- Execution of get_written_endpoint_with_issues_operation failed
+- Execution of endpoint_write_to_disk failed
+- Execution of <PageEndpoint as Endpoint>::output failed
+- Failed to write page endpoint /_app
+- Execution of PageEndpoint::output failed
+- Execution of *ChunkGroupResult::all_assets failed
+- Execution of PageEndpoint::client_chunk_group failed
+- Execution of PageEndpoint::client_evaluatable_assets failed
+- content is not available as task execution failed
+- Execution of PageEndpoint::client_module failed
+- content is not available as task execution failed
+- Execution of *create_page_loader_entry_module failed
+- Execution of PagesProject::client_module_context failed
+- Execution of *ModuleAssetContext::new failed
+- Execution of get_client_module_options_context failed
+- Execution of get_jsx_transform_options failed
+- Execution of assert_can_resolve_react_refresh failed
+- Execution of *ResolveResult::first_source failed
+- Execution of *resolve failed
+- Execution of *apply_cjs_specific_options failed
+- Execution of resolve_options failed
+- Execution of *ResolveOptions::with_extended_fallback_import_map failed
+- Execution of ResolveOptions::with_extended_import_map failed
+- Failed to restore task data (corrupted database or bug): Meta for ImportMap::extend (TaskId 132996))
+  
+  Caused by:
+      0: Looking up data for TaskId 132996 from database failed
+      1: Unable to open static sorted file referenced from 00000072.meta
+      2: Unable to open static sorted file 00000068.sst
+      3: No such file or directory (os error 2)
+[00:42:19.805] Server  ERROR   TurbopackInternalError: Failed to write page endpoint /_app
+
+Caused by:
+- content is not available as task execution failed
+- content is not available as task execution failed
+- Failed to restore task data (corrupted database or bug): Meta for ImportMap::extend (TaskId 132996))
+
+Debug info:
+- Execution of get_written_endpoint_with_issues_operation failed
+- Execution of endpoint_write_to_disk failed
+- Execution of <PageEndpoint as Endpoint>::output failed
+- Failed to write page endpoint /_app
+- Execution of PageEndpoint::output failed
+- Execution of *ChunkGroupResult::all_assets failed
+- Execution of PageEndpoint::client_chunk_group failed
+- Execution of PageEndpoint::client_evaluatable_assets failed
+- content is not available as task execution failed
+- Execution of PageEndpoint::client_module failed
+- content is not available as task execution failed
+- Execution of *create_page_loader_entry_module failed
+- Execution of PagesProject::client_module_context failed
+- Execution of *ModuleAssetContext::new failed
+- Execution of get_client_module_options_context failed
+- Execution of get_jsx_transform_options failed
+- Execution of assert_can_resolve_react_refresh failed
+- Execution of *ResolveResult::first_source failed
+- Execution of *resolve failed
+- Execution of *apply_cjs_specific_options failed
+- Execution of resolve_options failed
+- Execution of *ResolveOptions::with_extended_fallback_import_map failed
+- Execution of ResolveOptions::with_extended_import_map failed
+- Failed to restore task data (corrupted database or bug): Meta for ImportMap::extend (TaskId 132996))
+  
+  Caused by:
+      0: Looking up data for TaskId 132996 from database failed
+      1: Unable to open static sorted file referenced from 00000072.meta
+      2: Unable to open static sorted file 00000068.sst
+      3: No such file or directory (os error 2)
+[00:00:45.180] Server  ERROR   调用 qwen-turbo 失败: Error: 阿里云API密钥未配置
+[00:00:45.213] Server  ERROR   调用 doubao-lite 失败: Error: 豆包API密钥未配置
